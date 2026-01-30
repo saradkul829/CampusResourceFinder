@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+
+{% block title %}Resources - UIUC Campus Resource Finder{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="page-header">
+        <h1>Campus Resources</h1>
+
+        <div class="filters">
+            <form method="get" class="filter-form">
+                <input type="text"
+                       name="search"
+                       value="{{ search_term }}"
+                       placeholder="Search resources..."
+                       class="filter-input">
+
+                <select name="category" class="filter-select">
+                    <option value="">All Categories</option>
+                    {% for category in categories %}
+                    <option value="{{ category }}"
+                            {% if category == selected_category %}selected{% endif %}>
+                        {{ category }}
+                    </option>
+                    {% endfor %}
+                </select>
+
+                <button type="submit" class="filter-btn">Filter</button>
+                <a href="/resources" class="clear-btn">Clear</a>
+            </form>
+        </div>
+    </div>
+
+    {% if resources %}
+    <div class="results-count">
+        Found {{ resources|length }} resource(s)
+    </div>
+
+    <div class="resource-grid">
+        {% for resource in resources %}
+        <div class="resource-card">
+            <div class="resource-header">
+                <h3>{{ resource.name }}</h3>
+                <span class="category-badge">{{ resource.category }}</span>
+            </div>
+
+            <p class="resource-description">{{ resource.description }}</p>
+
+            <div class="resource-info">
+                <p><strong>Location:</strong> {{ resource.location }}</p>
+                <p><strong>Hours:</strong> {{ resource.hours }}</p>
+                <p><strong>Rating:</strong> {{ resource.rating }}/5.0</p>
+            </div>
+
+            <div class="resource-tags">
+                {% for tag in resource.tags %}
+                <span class="tag">{{ tag }}</span>
+                {% endfor %}
+            </div>
+
+            <div class="resource-actions">
+                <a href="/resource/{{ resource.id }}" class="btn-primary">View Details</a>
+                <a href="{{ resource.website }}" target="_blank" class="btn-secondary">Visit Website</a>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+    {% else %}
+    <div class="no-results">
+        <p>No resources found matching your criteria.</p>
+        <a href="/resources" class="btn-primary">View All Resources</a>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

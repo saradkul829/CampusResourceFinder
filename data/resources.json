@@ -1,0 +1,108 @@
+{
+  "resources": [
+    {
+      "id": 1,
+      "name": "CARE (Center for Academic Resources in Engineering)",
+      "category": "Academic Support",
+      "description": "Free tutoring and study spaces for engineering students",
+      "location": "112 Grainger Library",
+      "hours": "Monday-Thursday: 10am-8pm, Friday: 10am-5pm",
+      "contact": "care@illinois.edu",
+      "website": "https://care.engr.illinois.edu",
+      "services": ["Tutoring", "Study Spaces", "Workshops"],
+      "rating": 4.5,
+      "tags": ["engineering", "tutoring", "study"]
+    },
+    {
+      "id": 2,
+      "name": "Counseling Center",
+      "category": "Mental Health",
+      "description": "Confidential mental health services for students",
+      "location": "610 East John Street",
+      "hours": "Monday-Friday: 8am-5pm",
+      "contact": "(217) 333-3704",
+      "website": "https://counselingcenter.illinois.edu",
+      "services": ["Individual Therapy", "Group Therapy", "Crisis Support"],
+      "rating": 4.7,
+      "tags": ["mental health", "counseling", "wellness"]
+    },
+    {
+      "id": 3,
+      "name": "Career Center",
+      "category": "Career Services",
+      "description": "Resume reviews, interview prep, and job search support",
+      "location": "715 S. Wright Street",
+      "hours": "Monday-Friday: 8:30am-5pm",
+      "contact": "careers@illinois.edu",
+      "website": "https://careercenter.illinois.edu",
+      "services": ["Resume Review", "Mock Interviews", "Job Board", "Career Counseling"],
+      "rating": 4.3,
+      "tags": ["career", "jobs", "resume", "interview"]
+    },
+    {
+      "id": 4,
+      "name": "Grainger Engineering Library",
+      "category": "Study Spaces",
+      "description": "24/7 study space with technology resources",
+      "location": "1301 W. Springfield Ave",
+      "hours": "24/7 during semester",
+      "contact": "askengr@library.illinois.edu",
+      "website": "https://library.illinois.edu/grn",
+      "services": ["Study Spaces", "Computers", "Printing", "Makerspace"],
+      "rating": 4.8,
+      "tags": ["study", "library", "24/7", "computers"]
+    },
+    {
+      "id": 5,
+      "name": "Writers Workshop",
+      "category": "Academic Support",
+      "description": "Free writing consultations for all students",
+      "location": "111 English Building",
+      "hours": "Monday-Friday: 9am-5pm",
+      "contact": "writers@illinois.edu",
+      "website": "https://www.writersworkshop.illinois.edu",
+      "services": ["Writing Consultations", "ESL Support", "Graduate Writing"],
+      "rating": 4.6,
+      "tags": ["writing", "tutoring", "ESL"]
+    },
+    {
+      "id": 6,
+      "name": "McKinley Health Center",
+      "category": "Health Services",
+      "description": "Primary healthcare services for students",
+      "location": "1109 S. Lincoln Ave",
+      "hours": "Monday-Friday: 8am-5pm",
+      "contact": "(217) 333-2700",
+      "website": "https://mckinley.illinois.edu",
+      "services": ["Primary Care", "Mental Health", "Pharmacy", "Lab Services"],
+      "rating": 4.2,
+      "tags": ["health", "medical", "wellness"]
+    },
+    {
+      "id": 7,
+      "name": "Campus Recreation (ARC)",
+      "category": "Recreation",
+      "description": "Fitness center, pools, and recreation programs",
+      "location": "201 E. Peabody Drive",
+      "hours": "Varies by facility",
+      "contact": "campusrec@illinois.edu",
+      "website": "https://campusrec.illinois.edu",
+      "services": ["Gym", "Pool", "Classes", "Intramurals"],
+      "rating": 4.7,
+      "tags": ["fitness", "recreation", "gym", "sports"]
+    },
+    {
+      "id": 8,
+      "name": "Office of Minority Student Affairs",
+      "category": "Student Support",
+      "description": "Support and resources for underrepresented students",
+      "location": "610 E. John Street",
+      "hours": "Monday-Friday: 8:30am-5pm",
+      "contact": "omsa@illinois.edu",
+      "website": "https://omsa.illinois.edu",
+      "services": ["Mentoring", "Academic Support", "Community Building"],
+      "rating": 4.5,
+      "tags": ["diversity", "support", "community"]
+    }
+  ]
+}

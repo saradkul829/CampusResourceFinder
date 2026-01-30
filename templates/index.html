@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="hero">
+    <div class="container">
+        <h1>Find UIUC Campus Resources</h1>
+        <p>Discover tutoring, mental health services, career support, and more</p>
+
+        <div class="search-container">
+            <form action="/resources" method="get">
+                <input type="text"
+                       name="search"
+                       placeholder="Search for resources (e.g., tutoring, counseling, gym)..."
+                       class="search-input">
+                <button type="submit" class="search-btn">Search</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <h2>Browse by Category</h2>
+    <div class="category-grid">
+        {% for category in categories %}
+        <a href="/resources?category={{ category }}" class="category-card">
+            <h3>{{ category }}</h3>
+            <p>Explore resources</p>
+        </a>
+        {% endfor %}
+    </div>
+
+    <div class="info-section">
+        <h2>About This Tool</h2>
+        <p>
+            The UIUC Campus Resource Finder helps students quickly discover and access
+            campus resources for academic success, mental health, career development, and more.
+        </p>
+        <p>
+            This is a student-built project and not officially affiliated with UIUC.
+            Always verify information with official university sources.
+        </p>
+    </div>
+</div>
+{% endblock %}

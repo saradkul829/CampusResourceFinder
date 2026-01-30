@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+
+{% block title %}{{ resource.name }} - UIUC Campus Resource Finder{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="breadcrumb">
+        <a href="/">Home</a> / <a href="/resources">Resources</a> / {{ resource.name }}
+    </div>
+
+    <div class="detail-container">
+        <div class="detail-header">
+            <h1>{{ resource.name }}</h1>
+            <span class="category-badge-large">{{ resource.category }}</span>
+        </div>
+
+        <div class="detail-grid">
+            <div class="detail-main">
+                <section class="detail-section">
+                    <h2>About</h2>
+                    <p>{{ resource.description }}</p>
+                </section>
+
+                <section class="detail-section">
+                    <h2>Services Offered</h2>
+                    <ul class="services-list">
+                        {% for service in resource.services %}
+                        <li>{{ service }}</li>
+                        {% endfor %}
+                    </ul>
+                </section>
+
+                <section class="detail-section">
+                    <h2>Tags</h2>
+                    <div class="resource-tags">
+                        {% for tag in resource.tags %}
+                        <span class="tag">{{ tag }}</span>
+                        {% endfor %}
+                    </div>
+                </section>
+            </div>
+
+            <div class="detail-sidebar">
+                <div class="info-box">
+                    <h3>Contact Information</h3>
+                    <p><strong>Location:</strong><br>{{ resource.location }}</p>
+                    <p><strong>Hours:</strong><br>{{ resource.hours }}</p>
+                    <p><strong>Contact:</strong><br>{{ resource.contact }}</p>
+                    <p><strong>Rating:</strong> {{ resource.rating }}/5.0</p>
+                </div>
+
+                <a href="{{ resource.website }}" target="_blank" class="btn-primary btn-block">
+                    Visit Official Website
+                </a>
+            </div>
+        </div>
+
+        {% if related_resources %}
+        <section class="related-section">
+            <h2>Related Resources</h2>
+            <div class="related-grid">
+                {% for related in related_resources %}
+                <div class="related-card">
+                    <h4>{{ related.name }}</h4>
+                    <p>{{ related.description[:100] }}...</p>
+                    <a href="/resource/{{ related.id }}" class="btn-secondary">View Details</a>
+                </div>
+                {% endfor %}
+            </div>
+        </section>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}
